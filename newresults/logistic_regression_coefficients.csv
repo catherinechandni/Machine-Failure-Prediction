@@ -1,0 +1,8 @@
+Feature,Coefficient
+air_temperature_k,1.781052415725508
+process_temperature_k,-1.2305211425433558
+rotational_speed_rpm,1.7311001945461073
+torque_nm,2.4052864458378944
+tool_wear_min,0.8604824572278668
+type_L,0.4633234627385935
+type_M,-0.0004392322100579653
