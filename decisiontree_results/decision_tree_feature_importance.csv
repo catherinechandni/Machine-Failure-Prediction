@@ -1,0 +1,8 @@
+Feature,Importance
+num__rotational_speed_rpm,0.35363189037971027
+num__torque_nm,0.32776795646748075
+num__tool_wear_min,0.2697353983611666
+num__air_temperature_k,0.029105414970484727
+num__process_temperature_k,0.012051879126262025
+cat__type_L,0.007707460694895746
+cat__type_M,0.0
